@@ -1,0 +1,24 @@
+# Core Data Science Libraries
+pandas==2.1.4
+numpy==1.26.3
+scikit-learn==1.4.0
+
+# Visualization Libraries
+plotly==5.18.0
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# Web Framework
+streamlit==1.30.0
+
+# Jupyter for Notebooks
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.28.0
+
+# Utilities
+python-dateutil==2.8.2
+openpyxl==3.1.2  # For reading Excel files if needed
+
+# Optional but useful
+scipy==1.11.4  # For statistical functions
